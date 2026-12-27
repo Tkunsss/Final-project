@@ -1,0 +1,31 @@
+﻿Code,Category,English meaning (PDF wording),PDF page,Texture file
+R1-04,Prohibitory,No entry,23,R1-04.png
+R1-13,Prohibitory,No entry for motorcycle,26,R1-13.png
+R1-15,Prohibitory,No entry for large-sized truck,26,R1-15.png
+R1-16,Prohibitory,No entry for large-sized bus,26,R1-16.png
+R1-19,Prohibitory,No parking,27,R1-19.png
+R1-20,Prohibitory,No stopping,27,R1-20.png
+R1-42,Prohibitory,End of maximum speed limit,33,R1-42.png
+R1-41,Prohibitory,Maximum speed limit,33,R1-41.png
+R2-01,Mandatory,Keep right,36,R2-01.png
+R2-02,Mandatory,Keep left,36,R2-02.png
+R2-03,Mandatory,Turn right ahead,36,R2-03.png
+R2-04,Mandatory,Turn left ahead,36,R2-04.png
+R2-07,Mandatory,Turn right,37,R2-07.png
+R2-10,Mandatory,Straight through only,38,R2-10.png
+R3-01,Priority,Stop at intersection,43,R3-01.png
+R3-02,Priority,Give way at intersection,43,R3-02.png
+R3-03,Priority,Give way at roundabout,43,R3-03.png
+R3-04,Priority,Priority road at first junction,43,R3-04.png
+R3-05,Priority,Main road,44,R3-05.png
+W1-09,Warning,Y-intersection ahead,49,W1-09.png
+W1-16,Warning,Roundabout ahead,50,W1-16.png
+W1-33,Warning,Children crossing,55,W1-33.png
+W1-34,Warning,Pedestrian crossing,55,W1-34.png
+W1-38,Warning,Slippery road,56,W1-38.png
+W1-42,Warning,Traffic lights ahead,57,W1-42.png
+W2-01,Temporary,Road works ahead,61,W2-01.png
+W2-03,Temporary,Loose stones,61,W2-03.png
+W2-05,Temporary,Detour to the right,62,W2-05.png
+W2-06,Temporary,Detour to the left,62,W2-06.png
+W2-07,Temporary,Traffic cone,62,W2-07.png
