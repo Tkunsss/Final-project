@@ -1,4 +1,4 @@
-# Phnom Penh Traffic Safety Mini-Game
+# Traffic Safety Mini-Game
 
 A Unity 3D driving mini-game focused on safe city driving in Phnom Penh.
 The project includes a guided beginner level, a more challenging second level,
