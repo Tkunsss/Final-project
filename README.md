@@ -7,7 +7,15 @@ interface.
 
 ## Play the Built Game
 
-Run `Build/Final project.exe` on Windows. No separate Unity installation is required.
+No Unity installation is required to play the Windows build.
+
+1. Open the GitHub repository: https://github.com/Tkunsss/Final-project
+2. Click the green **Code** button.
+3. Select **Download ZIP**.
+4. Extract the downloaded ZIP file.
+5. Open the extracted `Build` folder.
+6. Double-click `Final project.exe`.
+7. If Windows Defender SmartScreen shows a warning, select **More info**, then **Run anyway**.
 
 ## Demo
 
