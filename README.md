@@ -9,6 +9,10 @@ interface.
 
 Run `Build/Final project.exe` on Windows. No separate Unity installation is required.
 
+## Demo
+
+- [Watch the latest gameplay demo](https://youtu.be/8BKnqDD4pNw?si=Ydnn-vkekLnYUcqX)
+
 ## Controls
 
 - **W / S**: Accelerate / brake

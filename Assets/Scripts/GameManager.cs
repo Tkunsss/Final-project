@@ -1011,6 +1011,7 @@ public sealed class GameManager : MonoBehaviour
             return false;
 
         IReadOnlyList<RoadSegment> roads = activeGraph.Roads;
+        Vector3 playerPosition = vehicleBody.position;
         for (int i = 0; i < roads.Count; i++)
         {
             RoadSegment road = roads[i];
@@ -1018,7 +1019,27 @@ public sealed class GameManager : MonoBehaviour
             if (surface == null || !surface.enabled || !surface.gameObject.activeInHierarchy)
                 continue;
 
-            lowestRoadHeight = Mathf.Min(lowestRoadHeight, surface.bounds.min.y);
+            Bounds surfaceBounds = surface.bounds;
+            float horizontalMargin = 2f;
+            if (playerPosition.x < surfaceBounds.min.x - horizontalMargin
+                || playerPosition.x > surfaceBounds.max.x + horizontalMargin
+                || playerPosition.z < surfaceBounds.min.z - horizontalMargin
+                || playerPosition.z > surfaceBounds.max.z + horizontalMargin)
+            {
+                continue;
+            }
+
+            Ray downwardRay = new Ray(
+                new Vector3(
+                    playerPosition.x,
+                    surfaceBounds.max.y + 100f,
+                    playerPosition.z),
+                Vector3.down);
+            RaycastHit hit;
+            if (!surface.Raycast(downwardRay, out hit, 500f))
+                continue;
+
+            lowestRoadHeight = Mathf.Min(lowestRoadHeight, hit.point.y);
         }
 
         return !float.IsPositiveInfinity(lowestRoadHeight)
