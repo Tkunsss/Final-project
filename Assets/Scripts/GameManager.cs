@@ -786,6 +786,15 @@ public sealed class GameManager : MonoBehaviour
 #endif
     }
 
+    [ContextMenu("Reset Level Progress")]
+    public void ResetLevelProgress()
+    {
+        PlayerPrefs.DeleteKey(Level1CompletionKey);
+        PlayerPrefs.Save();
+        level1Completed = false;
+        UpdateLevel2Lock();
+    }
+
     public void SelectLevel(int level)
     {
         if (state != DemoGameState.MainMenu)
@@ -1354,7 +1363,7 @@ public sealed class GameManager : MonoBehaviour
 
         mainMenuPanel = CreateFullPanel("MainMenu", canvas.transform);
         CreateText(mainMenuPanel.transform, "MainMenuTitle",
-            "PHNOM PENH\nDRIVING EDUCATION", 68f,
+            "TRAFFIC SAFETY \nMINI-GAME", 68f,
             new Vector2(0.5f, 0.72f), new Vector2(0.75f, 0.88f),
             TextAlignmentOptions.Center);
         selectedLevelText = CreateText(mainMenuPanel.transform, "SelectedLevelText",

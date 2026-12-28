@@ -24,6 +24,11 @@ public sealed class ThirdPersonVehicleCamera : MonoBehaviour
     private Renderer windshieldRenderer;
     private bool windshieldWasEnabled;
 
+    public bool IsDriverView
+    {
+        get { return driverView; }
+    }
+
     public void Configure(Transform followTarget)
     {
         RestoreWindshield();
@@ -32,6 +37,14 @@ public sealed class ThirdPersonVehicleCamera : MonoBehaviour
         if (Application.isPlaying)
             UpdateWindshieldVisibility();
         orbitInitialized = false;
+    }
+
+    public void ToggleView()
+    {
+        driverView = !driverView;
+        if (!driverView)
+            orbitInitialized = false;
+        UpdateWindshieldVisibility();
     }
 
     private void Awake()
@@ -48,6 +61,10 @@ public sealed class ThirdPersonVehicleCamera : MonoBehaviour
 
     private void Update()
     {
+        Keyboard keyboard = Keyboard.current;
+        if (keyboard != null && keyboard.cKey.wasPressedThisFrame)
+            ToggleView();
+
         if (driverView)
             return;
 
